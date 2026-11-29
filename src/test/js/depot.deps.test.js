@@ -84,6 +84,36 @@ describe('depot.deps', () => {
     expect(Array.isArray(changes)).toBeTruthy()
   })
 
+  // The dependent's own declaration, its last release's pin (prev) and the dependency's version in this run.
+  const pinOf = async (decl, version, prev, dep = {}) => {
+    const pkg = {
+      name: 'cli',
+      latest: {meta: prev === undefined ? undefined : {dependencies: {core: prev}}},
+      manifest: {dependencies: {core: decl}},
+      ctx: {packages: {core: {name: 'core', version, ...dep}}},
+    }
+    pkg.ctx.packages.cli = pkg
+    const changes = await updateDeps(pkg)
+    return {pin: pkg.manifest.dependencies.core, ctx: pkg.dependencies.core, changes: changes.map(c => c.subj)}
+  }
+
+  test('updateDeps never publishes a declared version the dependency does not satisfy', async () => {
+    // The manifest keeps the first release's exact pin; the last release already went out with the actual one.
+    expect(await pinOf('0.1.0', '0.9.1', '0.9.1')).toEqual({pin: '0.9.1', ctx: '0.9.1', changes: []})
+    // The run after a stale publish puts it right, and says so.
+    expect(await pinOf('0.1.0', '0.9.1', '0.1.0')).toEqual({pin: '0.9.1', ctx: '0.9.1', changes: ['perf: dependencies core updated to 0.9.1']})
+    // No earlier release to compare with.
+    expect(await pinOf('0.1.0', '0.9.1')).toEqual({pin: '0.9.1', ctx: '0.9.1', changes: ['perf: dependencies core updated to 0.9.1']})
+    expect(await pinOf('workspace:^0.1.0', '0.9.1', '0.9.1')).toEqual({pin: '0.9.1', ctx: '0.9.1', changes: []})
+  })
+
+  test('updateDeps keeps a declaration the dependency satisfies, and pins a snapshot', async () => {
+    expect(await pinOf('^1.0.0', '1.2.0', '^1.0.0')).toEqual({pin: '^1.0.0', ctx: '^1.0.0', changes: []})
+    expect(await pinOf('workspace:^', '1.2.0', '^1.2.0')).toEqual({pin: '^1.2.0', ctx: '^1.2.0', changes: []})
+    expect(await pinOf('workspace:*', '1.2.0', '1.2.0')).toEqual({pin: '1.2.0', ctx: '1.2.0', changes: []})
+    expect((await pinOf('^1.0.0', '1.2.0', '^1.0.0', {preversion: '1.2.0-snap.abc'})).pin).toBe('1.2.0-snap.abc')
+  })
+
   test('topo returns pkg info and release queue', async () => {
     const {nodes, queue} = await topo({cwd: path.resolve(fixtures, 'regular-monorepo')})
     expect(nodes).toEqual(['a', 'b', 'c', 'd'])

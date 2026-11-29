@@ -23,7 +23,7 @@ export const updateDeps = async (pkg) => {
     const prev = pkg.latest.meta?.[scope]?.[name]
     const actual = dep?.version
     const next = resolveNextVersion(version, actual, prev)
-    const _version = dep?.preversion || next || subsWorkspace(version, actual) // NOTE preversion should always be pinned
+    const _version = dep?.preversion || resolvePin(version, actual) // NOTE preversion should always be pinned
 
     pkg[scope] = {...pkg[scope], [name]: _version}  // Update pkg context
     deps[name] = _version                           // Update manifest
@@ -40,15 +40,19 @@ export const updateDeps = async (pkg) => {
   return changes
 }
 
+// The pin a release carries: the declaration if the dependency's version satisfies it, else that version. The manifest
+// is never written back, so an old exact pin there would otherwise go out again on every release that keeps it.
+export const resolvePin = (decl, actual) => {
+  // https://yarnpkg.com/features/workspaces
+  const range = subsWorkspace(decl, actual)
+  return actual && !semver.satisfies(actual, range) ? actual : range
+}
+
+// The new pin, or null if the last release (prev) went out with it already.
 export const resolveNextVersion = (decl, actual, prev) => {
   if (!decl) return null
-
-  // https://yarnpkg.com/features/workspaces
-  decl = subsWorkspace(decl, actual)
-
-  if (!semver.satisfies(actual, decl)) return actual === prev ? null : actual
-
-  return decl === prev ? null : decl
+  const pin = resolvePin(decl, actual)
+  return pin === prev ? null : pin
 }
 
 export const subsWorkspace = (decl, actual) => {
