@@ -1,3 +1,8 @@
+## [4.0.2](https://github.com/semrel-extra/zx-bulk-release/compare/v4.0.1...v4.0.2) (2026-11-29)
+
+### Fixes & improvements
+* fix(deps): never publish a declared dependency version the dependency does not satisfy ([a9a10e8](https://github.com/semrel-extra/zx-bulk-release/commit/a9a10e80648fb4f94fd6886cdd0ae810f3691df5))
+
 ## [4.0.1](https://github.com/semrel-extra/zx-bulk-release/compare/v4.0.0...v4.0.1) (2026-10-12)
 
 ### Fixes & improvements
