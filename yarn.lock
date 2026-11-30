@@ -185,6 +185,11 @@
   resolved "https://registry.yarnpkg.com/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz#b21affb804cc167c133d95f45b3a1dc1323b9a87"
   integrity sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g==
 
+"@isaacs/nonrecursive-glob-match@^1.1.0":
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz#b1d69b8938aab4c292f7fde628c47dc1dbd737ef"
+  integrity sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==
+
 "@jridgewell/resolve-uri@^3.1.0":
   version "3.1.2"
   resolved "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz"
@@ -436,77 +441,77 @@
   dependencies:
     "@types/node" "*"
 
-"@verdaccio/auth@8.1.7":
-  version "8.1.7"
-  resolved "https://registry.yarnpkg.com/@verdaccio/auth/-/auth-8.1.7.tgz#c3ae52fe77b12ee2fceb476655adaff6760274dd"
-  integrity sha512-U7SXtuPOLj5nO5XmxYLkuVdP/9djxX2eM81irYv+78n6rzBmEdYEwUQGAB0Z/qyMAo0gbOi5AhXg79K5kOBbMw==
+"@verdaccio/auth@8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@verdaccio/auth/-/auth-8.1.8.tgz#c977ca878e674eeecc338557cd38951194f8f7d1"
+  integrity sha512-rLaJmf9ZrWXQ9FV7xPBf4g9oIiGznxsq0fFLGu0EHl+YgsA2lE2DdVkk4fwhyMZutkKfAROaRrtMIijYQo2IgA==
   dependencies:
-    "@verdaccio/config" "8.4.0"
-    "@verdaccio/core" "8.4.0"
-    "@verdaccio/loaders" "8.1.7"
-    "@verdaccio/signature" "8.1.7"
+    "@verdaccio/config" "8.4.1"
+    "@verdaccio/core" "8.4.1"
+    "@verdaccio/loaders" "8.1.8"
+    "@verdaccio/signature" "8.1.8"
     debug "4.4.3"
     lodash "4.18.1"
-    verdaccio-htpasswd "13.1.7"
+    verdaccio-htpasswd "13.1.8"
 
-"@verdaccio/config@8.4.0":
-  version "8.4.0"
-  resolved "https://registry.yarnpkg.com/@verdaccio/config/-/config-8.4.0.tgz#a535c99e51d00574bc6d4986b202dc63b52ac6c1"
-  integrity sha512-rF7IxJjoPLKpp+FWs/k4v4sOcIKuuAlEWW69+sZiQfEpjBXRqXoUuYw0FjSwcmNrRs8+U1KYiegcM0MHgl2+5A==
+"@verdaccio/config@8.4.1":
+  version "8.4.1"
+  resolved "https://registry.yarnpkg.com/@verdaccio/config/-/config-8.4.1.tgz#42e717b9d39cb5e4b6239d296db3091d348795d6"
+  integrity sha512-8bvSPUzEPP595sFIgOyt8D9vEHfdeQkFwYVBjQ7YFLhkIYmo6siSozh7bgSCOBYmr/lwmL0D4jzFrosz9hvYTQ==
   dependencies:
-    "@verdaccio/core" "8.4.0"
+    "@verdaccio/core" "8.4.1"
     debug "4.4.3"
     js-yaml "5.5.0"
     lodash "4.18.1"
 
-"@verdaccio/core@8.4.0":
-  version "8.4.0"
-  resolved "https://registry.yarnpkg.com/@verdaccio/core/-/core-8.4.0.tgz#90d7b9b96cfc50253595239b973963d8e4afedd9"
-  integrity sha512-+0Fug/ilB+LmTgh1oO4vum054ADtJM1gGgZtUUwz6nxbtvnCmRK/kKl8Wa3d2UtySYkTAQOtET1WJwlkzzQ4DA==
+"@verdaccio/core@8.4.1":
+  version "8.4.1"
+  resolved "https://registry.yarnpkg.com/@verdaccio/core/-/core-8.4.1.tgz#2eb0e617d024254d86f5338dbac8846f199527aa"
+  integrity sha512-JdcoEhVrKx+/l7y5h8iDAg4CSDmkc9EpENCWyJZMJGQO1vKE9bNqI7ty4G5Pu5z8DZy3z2c46fXXOM9zGr17kg==
   dependencies:
     ajv "8.20.0"
     http-errors "2.0.1"
     http-status-codes "2.3.0"
     lodash "4.18.1"
-    minimatch "10.2.6"
+    minimatch "11.0.9"
     process-warning "1.0.0"
-    semver "7.8.5"
+    semver "7.8.6"
 
-"@verdaccio/file-locking@13.1.0":
-  version "13.1.0"
-  resolved "https://registry.yarnpkg.com/@verdaccio/file-locking/-/file-locking-13.1.0.tgz#d5253b5a1c5d63b6b39a6b9b7a6e46b7ab92c489"
-  integrity sha512-rGFfdyCZdgpbkROJJfjOA01R5BFtzrnDAhNIkxxc/yWZ6Cir+MRHpEbN2weOEPAwYDke9Wms4JKhpsStu+iV8Q==
+"@verdaccio/file-locking@13.1.1":
+  version "13.1.1"
+  resolved "https://registry.yarnpkg.com/@verdaccio/file-locking/-/file-locking-13.1.1.tgz#77100acd2854fbf056721165833218be2dc048c4"
+  integrity sha512-RCjaXkyyOLuPdKGs7uihVN8ON7FjOytsXZhoiuuJWlNGJ4VXRbdWvsTIoJexsmZCZXrmdeJpmw9Yonm2dpA8OQ==
   dependencies:
     lockfile "1.0.4"
 
-"@verdaccio/hooks@8.1.8":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@verdaccio/hooks/-/hooks-8.1.8.tgz#ea474321292a48e27d1118b28116250f45105eec"
-  integrity sha512-qRl/GWPjszIimYx9d9IM/Nk1LrlYPdjiL0EJDY8sys24f0BJ6lrZ0Z6DPYhONbZZ29aMaYdvT08VExi7W6gYTQ==
+"@verdaccio/hooks@8.1.9":
+  version "8.1.9"
+  resolved "https://registry.yarnpkg.com/@verdaccio/hooks/-/hooks-8.1.9.tgz#855b3377aca6834a087381c262e4b0acef2c90da"
+  integrity sha512-OrPEzHxjqKtCKV5JU/EDwWsreLS08Fy/csGEQzrb8f68sklSrg0fRMXvXo1h4j22fMVRfyaxMqCKj4KUTh/KAg==
   dependencies:
-    "@verdaccio/core" "8.4.0"
-    "@verdaccio/logger" "8.1.7"
+    "@verdaccio/core" "8.4.1"
+    "@verdaccio/logger" "8.1.8"
     debug "4.4.3"
     got "15.1.0"
     handlebars "4.7.10"
 
-"@verdaccio/loaders@8.1.7":
-  version "8.1.7"
-  resolved "https://registry.yarnpkg.com/@verdaccio/loaders/-/loaders-8.1.7.tgz#340e8b5b0f1f710b06396114992ba6d5d36f6952"
-  integrity sha512-iYieWpHOlf9tp518iqlwJAyb3pI034OK301xjeLtSPUwXO0QwgWzloauljTo8hZolccpz/Q+8QLqOKzk9QkVAw==
+"@verdaccio/loaders@8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@verdaccio/loaders/-/loaders-8.1.8.tgz#6dd05ae287acb2032bd441eb01bd1be21086c28d"
+  integrity sha512-aYyx9fhpQyN3D7xyaIUZY84ydSQdPmWRoqFMPWpD/1wVJG3J0FSg+pZ5L3s8bJoCJXogfDaHzCvxwDyuKDl2kg==
   dependencies:
-    "@verdaccio/core" "8.4.0"
+    "@verdaccio/core" "8.4.1"
     debug "4.4.3"
     lodash "4.18.1"
 
-"@verdaccio/local-storage-legacy@11.4.7":
-  version "11.4.7"
-  resolved "https://registry.yarnpkg.com/@verdaccio/local-storage-legacy/-/local-storage-legacy-11.4.7.tgz#d866410e0bfd311df1f41dda4dc29254f9eb5ab1"
-  integrity sha512-kx+MuVUPXWyOUxlTd1grsal9FwjENE1dK39eawpOcq62w0ISBhT/jjauW8lL7KgZjbF2dhTj9lYTnAF7bfHdiA==
+"@verdaccio/local-storage-legacy@11.4.8":
+  version "11.4.8"
+  resolved "https://registry.yarnpkg.com/@verdaccio/local-storage-legacy/-/local-storage-legacy-11.4.8.tgz#ea0bfcc13d95ab6751f7e4a88d181bfdb069054e"
+  integrity sha512-pGzBt/aMvNwgsxjXZxvoeY9gfsKnozu33R9Vt5JP45BCuS47rv/pWygtkQ5akn0br/eMPa7MTnvo1jCqXl0Oug==
   dependencies:
-    "@verdaccio/core" "8.4.0"
-    "@verdaccio/file-locking" "13.1.0"
-    "@verdaccio/streams" "10.3.0"
+    "@verdaccio/core" "8.4.1"
+    "@verdaccio/file-locking" "13.1.1"
+    "@verdaccio/streams" "10.3.1"
     debug "4.4.3"
     globby "11.1.0"
     lodash "4.18.1"
@@ -514,20 +519,20 @@
     mkdirp "1.0.4"
     sanitize-filename "1.6.4"
 
-"@verdaccio/logger-commons@8.1.7":
-  version "8.1.7"
-  resolved "https://registry.yarnpkg.com/@verdaccio/logger-commons/-/logger-commons-8.1.7.tgz#fb78f04f55a2b8ba128b7cadd9e2847c7afcf50a"
-  integrity sha512-9+eAkZCKhqiGP/mOvt8QfOd7ReQgWBEZrWZdeNwAXUmNA3uEISQ4xKS3FT096vKjfk4HHOwodMx/enBPu61+Yg==
+"@verdaccio/logger-commons@8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@verdaccio/logger-commons/-/logger-commons-8.1.8.tgz#0ee26d689884e82dedf85f54b9c411550334058e"
+  integrity sha512-DJH+fCNJubrXhg44wGwXwcQF3YzNMIKygV1IC1culE2ptY7c6VTF2cI7uIVOMKfU0TWOTRVQzi33zKykAY6cfQ==
   dependencies:
-    "@verdaccio/core" "8.4.0"
-    "@verdaccio/logger-prettify" "8.1.1"
+    "@verdaccio/core" "8.4.1"
+    "@verdaccio/logger-prettify" "8.1.2"
     colorette "2.0.20"
     debug "4.4.3"
 
-"@verdaccio/logger-prettify@8.1.1":
-  version "8.1.1"
-  resolved "https://registry.yarnpkg.com/@verdaccio/logger-prettify/-/logger-prettify-8.1.1.tgz#4bc1046ed0c30921d886849104c824386165122c"
-  integrity sha512-RYRnTFS+yZCpHKPvL5o6zoQD5mlbJpsCRwCxwfGJZBtBXl5yMfaCRpsHKlEh6JUvH/kT9JEfpI4n7mbMCAxE9A==
+"@verdaccio/logger-prettify@8.1.2":
+  version "8.1.2"
+  resolved "https://registry.yarnpkg.com/@verdaccio/logger-prettify/-/logger-prettify-8.1.2.tgz#b1e3860b8cc7d8fe07fe30719b742ee28d840ab3"
+  integrity sha512-AfZuiIzimgWlZpFkrI9vwXjn8gPCRn6Kox5OuwQxXqaTI9qlr4PtyQefUELbmyTlfJdKkqJAuut0jxucvt83jg==
   dependencies:
     colorette "2.0.20"
     dayjs "1.11.23"
@@ -536,84 +541,85 @@
     pino-abstract-transport "1.2.0"
     sonic-boom "3.8.1"
 
-"@verdaccio/logger@8.1.7":
-  version "8.1.7"
-  resolved "https://registry.yarnpkg.com/@verdaccio/logger/-/logger-8.1.7.tgz#149a73e43fd947763542471af7a1426b70507f30"
-  integrity sha512-NU8dRB2/n9zf8a+vqw2Vp4T721soNALUyM4nMYg9Ep9/xmm5SGl3WPsYtngjq23mTVrlOhF6eyaDnW6t5cw6BQ==
+"@verdaccio/logger@8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@verdaccio/logger/-/logger-8.1.8.tgz#d7fc3e61fce53292ad4b6762bb5545aa59819352"
+  integrity sha512-+a0qx715YIfxPuZKlzHYaxqqxiODQ3CmKURc3dWxqH8s1hzQ6hoRS3l/ylP+hu8pVp92zoXmGr1XzlCrI+JDlg==
   dependencies:
-    "@verdaccio/logger-commons" "8.1.7"
+    "@verdaccio/logger-commons" "8.1.8"
     pino "9.14.0"
 
-"@verdaccio/middleware@8.2.1":
-  version "8.2.1"
-  resolved "https://registry.yarnpkg.com/@verdaccio/middleware/-/middleware-8.2.1.tgz#e2c8ed5a05fbed5ad3e8a50d4b2b0f40a724bacd"
-  integrity sha512-CvrKS9NT+Xv7a+kdNyWehZkkkBkgkWZH5HEy6Ry4PmyQnKCqSbycZjCc0FRqV2chJUXXH+Fc7yqCu54KzmkkmA==
+"@verdaccio/middleware@8.2.2":
+  version "8.2.2"
+  resolved "https://registry.yarnpkg.com/@verdaccio/middleware/-/middleware-8.2.2.tgz#aebf244bc5a0d5a9c27c6c426ccafd08ac647953"
+  integrity sha512-0DArPeqYoEMXWsa9G/Ijp78XA1JfptjVtQHdJib/Nsz8+PfOUsvCfRQzZVFOV9vXZ8Y5LJW8QpRB/tIRi2cG4w==
   dependencies:
-    "@verdaccio/config" "8.4.0"
-    "@verdaccio/core" "8.4.0"
-    "@verdaccio/url" "13.1.7"
+    "@verdaccio/config" "8.4.1"
+    "@verdaccio/core" "8.4.1"
+    "@verdaccio/url" "13.1.8"
     debug "4.4.3"
     express "4.22.3"
     express-rate-limit "5.5.1"
     lodash "4.18.1"
     lru-cache "7.18.3"
 
-"@verdaccio/package-filter@13.2.5":
-  version "13.2.5"
-  resolved "https://registry.yarnpkg.com/@verdaccio/package-filter/-/package-filter-13.2.5.tgz#3fdf1b1a8fc402e6a2f2c36285c35004d084c876"
-  integrity sha512-sktc/mZrdbjFD5VZioQPHF8Xih95u2fVC8JXQWUC1JMCFc+NNM4BKtP4TIJRWXODHQrAv8rOreBFLlUl+Y/iIA==
+"@verdaccio/package-filter@13.3.0":
+  version "13.3.0"
+  resolved "https://registry.yarnpkg.com/@verdaccio/package-filter/-/package-filter-13.3.0.tgz#498efc057ff25ecf1baa8ba9b37e8980aa69c52f"
+  integrity sha512-wXzrxIO33EEtBppbEQGd2UXX9epoye8YajTlctthwVUfWP+ugsoouOhbUujxMyZF7vNdKP6IBOEddSeKESociA==
   dependencies:
-    "@verdaccio/core" "8.4.0"
+    "@verdaccio/core" "8.4.1"
     debug "4.4.3"
-    semver "7.8.5"
+    minimatch "11.0.9"
+    semver "7.8.6"
 
-"@verdaccio/search-indexer@8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@verdaccio/search-indexer/-/search-indexer-8.1.0.tgz#2c7b0fb6b1d50fdcf7c26d7c963d849bca073886"
-  integrity sha512-N0vHWnSCZVEU3ffvbH/g4cRvGkXO+FJQcNggdY1wxT8LP7K6NJ0F6aq7jSF3ebW5IokdQMJuqWTNx18h8dgrsg==
+"@verdaccio/search-indexer@8.1.1":
+  version "8.1.1"
+  resolved "https://registry.yarnpkg.com/@verdaccio/search-indexer/-/search-indexer-8.1.1.tgz#54fc76686b503ea7d3fbe434b260d1927e82c01d"
+  integrity sha512-s7qWoiqjspRwKrpuOKF/A/YTF1RabGvwecwI7BnOifLVGzpZCJU1dC5u89RPLzmvrJYMsSbd2p5e7L+O7fKagw==
   dependencies:
     debug "4.4.3"
-    fuse.js "7.3.0"
+    fuse.js "7.5.0"
 
-"@verdaccio/signature@8.1.7":
-  version "8.1.7"
-  resolved "https://registry.yarnpkg.com/@verdaccio/signature/-/signature-8.1.7.tgz#e85eac246e710e9c0347d69bba3547343eb2c2b0"
-  integrity sha512-rxCafllF7u1Wi8lwemP5aOOJfBShozqQf83uaeYYS6OOe9V6mpNb6Qup55KUcUn5niCat2M686ulk9aBIYk0Pw==
+"@verdaccio/signature@8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@verdaccio/signature/-/signature-8.1.8.tgz#98609c69e1eb0b108cc9619c264f060af4e07eac"
+  integrity sha512-ATUKpa4Vx5EJtHJ7w3ijX1xqDKkouL1zNRiRRFJYs9tG3prsVjbkMqQO2NWxvriREO6C7cLFcJ48BJfIyp2b8Q==
   dependencies:
-    "@verdaccio/config" "8.4.0"
-    "@verdaccio/core" "8.4.0"
+    "@verdaccio/config" "8.4.1"
+    "@verdaccio/core" "8.4.1"
     debug "4.4.3"
     jsonwebtoken "9.0.3"
 
-"@verdaccio/streams@10.3.0":
-  version "10.3.0"
-  resolved "https://registry.yarnpkg.com/@verdaccio/streams/-/streams-10.3.0.tgz#53ffca3a92161c5507f8579fc5f71f394b3fc982"
-  integrity sha512-MARQAzAgS42GIawkrBVMTV81vRf2yqZmwonnQb9FWeGj+tsMcgpT/f2fWMQm/UubLpWxBBH6oCkmhFd29R2xGA==
+"@verdaccio/streams@10.3.1":
+  version "10.3.1"
+  resolved "https://registry.yarnpkg.com/@verdaccio/streams/-/streams-10.3.1.tgz#7cfada1a49d0dfdc132744685a758fb73d11402a"
+  integrity sha512-A1cTtPicMLsGA9ACC42UKZwynqHSOIvm27kSdjwlBsDryFlxtDvDYmIuALgCrgiXpH2d5Cl1GSBIBvDp47UEGQ==
 
-"@verdaccio/tarball@13.1.7":
-  version "13.1.7"
-  resolved "https://registry.yarnpkg.com/@verdaccio/tarball/-/tarball-13.1.7.tgz#c853b1a4284a84393a3af0e30fef9751cf0c420b"
-  integrity sha512-q8GaRaqZpMUQZ81D88pI4ZlMZoBgLxCZT+9o5ieSUVm5pCT2i4wo3xMBxlYLIkhez6daG6aS2NoGJ1tuNZcxNw==
+"@verdaccio/tarball@13.1.8":
+  version "13.1.8"
+  resolved "https://registry.yarnpkg.com/@verdaccio/tarball/-/tarball-13.1.8.tgz#f96cd96d976e435660d845effe06a3d3ce81250a"
+  integrity sha512-QzWRddlox4qtbvXo7ncFvLY+8yFQKVBg3eKc7RjfNwCdZ77bx69f0fbpMMfhI/Gla6mKaFlNnqanB/4jFuQNfQ==
   dependencies:
-    "@verdaccio/core" "8.4.0"
-    "@verdaccio/url" "13.1.7"
+    "@verdaccio/core" "8.4.1"
+    "@verdaccio/url" "13.1.8"
     debug "4.4.3"
     gunzip-maybe "1.4.2"
     tar-stream "3.2.2"
 
-"@verdaccio/ui-theme@9.0.0-next-9.46":
-  version "9.0.0-next-9.46"
-  resolved "https://registry.yarnpkg.com/@verdaccio/ui-theme/-/ui-theme-9.0.0-next-9.46.tgz#7ba4d986b17bb90b208c3f172956504002974fa5"
-  integrity sha512-hGKvreQeFjU7JhzrFI7pimhiSQcOnydEMSwNQO7YhFfceUIIpw1shaL7rykS/lqxoqOFO1CJN2gzsHA/6C61qw==
+"@verdaccio/ui-theme@9.0.0-next-9.47":
+  version "9.0.0-next-9.47"
+  resolved "https://registry.yarnpkg.com/@verdaccio/ui-theme/-/ui-theme-9.0.0-next-9.47.tgz#455a29ade580320319d63aa8b34549fbd4d339a9"
+  integrity sha512-8+r7eDhvIr07MoW8FoQ1aAxnAgpH5mwFOE78K7ffTvBTldUWZ1Z1xKbt6e/vyv/wRPwofmStodyohjaBancJJQ==
   dependencies:
     debug "4.4.3"
 
-"@verdaccio/url@13.1.7":
-  version "13.1.7"
-  resolved "https://registry.yarnpkg.com/@verdaccio/url/-/url-13.1.7.tgz#1612b771132435518e1fa7d391019b997ce38aac"
-  integrity sha512-a93xon0PXP8zXEsZyR+XCox1nllCYVq0HNEics3vTxkTXN/d5RrOix6/rVoCUc8+IF+iy+mYk/u7L+GdxT197g==
+"@verdaccio/url@13.1.8":
+  version "13.1.8"
+  resolved "https://registry.yarnpkg.com/@verdaccio/url/-/url-13.1.8.tgz#3c5d5cc9b70c6d816f81847f32b01e4b3b22953e"
+  integrity sha512-2JmqWujz7VE3FRMnVI/QhIyC08tHEzB1I1NnMCFzkElYnSM4HkAdJYDl1s8kpg8kdq7Wy4KaR7a55mgnJKUIRw==
   dependencies:
-    "@verdaccio/core" "8.4.0"
+    "@verdaccio/core" "8.4.1"
     debug "4.4.3"
     validator "13.15.35"
 
@@ -885,10 +891,10 @@ body-parser@~1.20.5:
     type-is "~1.6.18"
     unpipe "~1.0.0"
 
-brace-expansion@^5.0.8:
-  version "5.0.12"
-  resolved "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz#995fbb4750a77c4d16a7dc942ff2ca6ef8e675ec"
-  integrity sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==
+brace-expansion@^5.0.12:
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.0.tgz#719c6a5c65fc0dee849b69ff25b4c023458537e2"
+  integrity sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==
   dependencies:
     balanced-match "^4.0.2"
 
@@ -1489,10 +1495,10 @@ function-bind@^1.1.2:
   resolved "https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz"
   integrity sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA==
 
-fuse.js@7.3.0:
-  version "7.3.0"
-  resolved "https://registry.yarnpkg.com/fuse.js/-/fuse.js-7.3.0.tgz#68e1ea1c6c0ff262f1801a949a78edbe05b0bc13"
-  integrity sha512-plz8RVjfcDedTGfVngWH1jmJvBvAwi1v2jecfDerbEnMcmOYUEEwKFTHbNoCiYyzaK2Ws8lABkTCcRSqCY1q4w==
+fuse.js@7.5.0:
+  version "7.5.0"
+  resolved "https://registry.yarnpkg.com/fuse.js/-/fuse.js-7.5.0.tgz#c591b7bddad0135b9d28d190daa9415dd754c4c7"
+  integrity sha512-sQtrEfA+ez/3G0cCZecF70oqpCRttCexYUG4mUrtWL49ULUzUyxokt5kyqwtKzj1270RaKih+hcP3qLcumccow==
 
 get-intrinsic@^1.2.5, get-intrinsic@^1.2.6, get-intrinsic@^1.3.0:
   version "1.3.0"
@@ -2205,12 +2211,13 @@ mimic-response@^4.0.0:
   resolved "https://registry.yarnpkg.com/mimic-response/-/mimic-response-4.0.0.tgz#35468b19e7c75d10f5165ea25e75a5ceea7cf70f"
   integrity sha512-e5ISH9xMYU0DzrT+jl8q2ze9D6eWBto+I8CNpe+VI+K2J/F/k3PdkdTdz4wvGVH4NTpo+NRYTVIuMQEMMcsLqg==
 
-minimatch@10.2.6:
-  version "10.2.6"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-10.2.6.tgz#fd956bbe0b77241e9f15ac5dccb1c638060968ef"
-  integrity sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==
+minimatch@11.0.9:
+  version "11.0.9"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.9.tgz#00d0088671fa0d872ba1e2578f5abf3be0fe878e"
+  integrity sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==
   dependencies:
-    brace-expansion "^5.0.8"
+    "@isaacs/nonrecursive-glob-match" "^1.1.0"
+    brace-expansion "^5.0.12"
 
 minimist@^1.2.8:
   version "1.2.8"
@@ -2678,10 +2685,10 @@ sanitize-filename@1.6.4:
   dependencies:
     truncate-utf8-bytes "^1.0.0"
 
-semver@7.8.5:
-  version "7.8.5"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.5.tgz#39b646037dd50c14fb451e7e4cac58ed8b863f69"
-  integrity sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==
+semver@7.8.6:
+  version "7.8.6"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
+  integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
 
 semver@^7.5.4:
   version "7.7.2"
@@ -3134,51 +3141,51 @@ vary@^1, vary@~1.1.2:
   resolved "https://registry.npmjs.org/vary/-/vary-1.1.2.tgz"
   integrity sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==
 
-verdaccio-audit@13.1.8:
-  version "13.1.8"
-  resolved "https://registry.yarnpkg.com/verdaccio-audit/-/verdaccio-audit-13.1.8.tgz#02c257509dc69609a62126ef8d5c73082ba2c057"
-  integrity sha512-Q4B2NrbbsuFG3qHRHYtqhb9z+tFVnR1P1ahkJ6ROksMmdLe7J95d/5YrCLB/VRBfzNEXUadVuEx3BIr23XZYOg==
+verdaccio-audit@13.1.9:
+  version "13.1.9"
+  resolved "https://registry.yarnpkg.com/verdaccio-audit/-/verdaccio-audit-13.1.9.tgz#8072e927e3d0d63aa5c9f6fe11c04b498c9993f2"
+  integrity sha512-8A2z6kRWYw6/ZCKFN6TNP9c7wSfXp/cr0wqTORjUMdaNL4yQXps6BEUwd8jXknemAjHrmtTJs/TstJuSptXjtA==
   dependencies:
-    "@verdaccio/config" "8.4.0"
-    "@verdaccio/core" "8.4.0"
+    "@verdaccio/config" "8.4.1"
+    "@verdaccio/core" "8.4.1"
     express "4.22.3"
     https-proxy-agent "5.0.1"
     node-fetch cjs
 
-verdaccio-htpasswd@13.1.7:
-  version "13.1.7"
-  resolved "https://registry.yarnpkg.com/verdaccio-htpasswd/-/verdaccio-htpasswd-13.1.7.tgz#f4744d531403ad5ba9721373aaf373f5cb2f0d5e"
-  integrity sha512-7GHeRBfCLG8nC7eXN8RGHcUWJR63yjzZui7+gE8L3gYf458DCMAMe5rsIcofXx431DkeYYsRV7AdCWYXeGNhSQ==
+verdaccio-htpasswd@13.1.8:
+  version "13.1.8"
+  resolved "https://registry.yarnpkg.com/verdaccio-htpasswd/-/verdaccio-htpasswd-13.1.8.tgz#399015dd264f5f3a3660d5d8a668b9fc799fc701"
+  integrity sha512-QhOKNXD/ljW1ue/67DrAmIv8BoodWWYx5OVuNXQqTJTjgNajRmFTQYAlamKXFeGuhX4tkgMfRTi3v28Z8Ux0hg==
   dependencies:
-    "@verdaccio/core" "8.4.0"
-    "@verdaccio/file-locking" "13.1.0"
+    "@verdaccio/core" "8.4.1"
+    "@verdaccio/file-locking" "13.1.1"
     apache-md5 "1.1.8"
     bcryptjs "2.4.3"
     debug "4.4.3"
     http-errors "2.0.1"
     unix-crypt-td-js "1.1.4"
 
-verdaccio@6.11.3:
-  version "6.11.3"
-  resolved "https://registry.yarnpkg.com/verdaccio/-/verdaccio-6.11.3.tgz#5281bee54fa05715a51fab4603588183326e09e6"
-  integrity sha512-nCeCWBAZ9ab/Ux2Okyci5kMzfMG06oYIdd2q8xF1gch44tQDm80oNJv7jbYH404kCQZvtVGtHyjC7VBXAtniog==
+verdaccio@6.11.4:
+  version "6.11.4"
+  resolved "https://registry.yarnpkg.com/verdaccio/-/verdaccio-6.11.4.tgz#e1b6cf942923899710fb10d37293dac7eaba6d90"
+  integrity sha512-pL3egQcK1fBn0LrjASyjMZyK5IythLbTsIKfXz9m4IF0lN0sDs59izpE0h+q7mP1YoE0SntYejL6tWWqIAxJTQ==
   dependencies:
     "@cypress/request" "4.0.1"
-    "@verdaccio/auth" "8.1.7"
-    "@verdaccio/config" "8.4.0"
-    "@verdaccio/core" "8.4.0"
-    "@verdaccio/hooks" "8.1.8"
-    "@verdaccio/loaders" "8.1.7"
-    "@verdaccio/local-storage-legacy" "11.4.7"
-    "@verdaccio/logger" "8.1.7"
-    "@verdaccio/middleware" "8.2.1"
-    "@verdaccio/package-filter" "13.2.5"
-    "@verdaccio/search-indexer" "8.1.0"
-    "@verdaccio/signature" "8.1.7"
-    "@verdaccio/streams" "10.3.0"
-    "@verdaccio/tarball" "13.1.7"
-    "@verdaccio/ui-theme" "9.0.0-next-9.46"
-    "@verdaccio/url" "13.1.7"
+    "@verdaccio/auth" "8.1.8"
+    "@verdaccio/config" "8.4.1"
+    "@verdaccio/core" "8.4.1"
+    "@verdaccio/hooks" "8.1.9"
+    "@verdaccio/loaders" "8.1.8"
+    "@verdaccio/local-storage-legacy" "11.4.8"
+    "@verdaccio/logger" "8.1.8"
+    "@verdaccio/middleware" "8.2.2"
+    "@verdaccio/package-filter" "13.3.0"
+    "@verdaccio/search-indexer" "8.1.1"
+    "@verdaccio/signature" "8.1.8"
+    "@verdaccio/streams" "10.3.1"
+    "@verdaccio/tarball" "13.1.8"
+    "@verdaccio/ui-theme" "9.0.0-next-9.47"
+    "@verdaccio/url" "13.1.8"
     JSONStream "1.3.5"
     async "3.2.6"
     clipanion "4.0.0-rc.4"
@@ -3190,9 +3197,9 @@ verdaccio@6.11.3:
     lodash "4.18.1"
     lru-cache "7.18.3"
     mime "3.0.0"
-    semver "7.8.5"
-    verdaccio-audit "13.1.8"
-    verdaccio-htpasswd "13.1.7"
+    semver "7.8.6"
+    verdaccio-audit "13.1.9"
+    verdaccio-htpasswd "13.1.8"
 
 verror@1.10.0:
   version "1.10.0"
